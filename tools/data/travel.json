@@ -1,0 +1,154 @@
+{
+ "home": {
+  "name": "Austin, Texas",
+  "lon": -97.74,
+  "lat": 30.27
+ },
+ "been": [
+  {
+   "name": "Alaska",
+   "lon": -149.9,
+   "lat": 61.2
+  },
+  {
+   "name": "Las Vegas, Nevada",
+   "lon": -115.14,
+   "lat": 36.17
+  },
+  {
+   "name": "Hawaii",
+   "lon": -157.86,
+   "lat": 21.31
+  },
+  {
+   "name": "Michigan",
+   "lon": -83.05,
+   "lat": 42.33
+  },
+  {
+   "name": "New York",
+   "lon": -74,
+   "lat": 40.71
+  },
+  {
+   "name": "New Jersey",
+   "lon": -74.45,
+   "lat": 40.06
+  },
+  {
+   "name": "Virginia",
+   "lon": -77.05,
+   "lat": 38.8
+  },
+  {
+   "name": "Boston",
+   "lon": -71.06,
+   "lat": 42.36
+  },
+  {
+   "name": "The Carolinas",
+   "lon": -79.93,
+   "lat": 32.78
+  },
+  {
+   "name": "Florida",
+   "lon": -80.19,
+   "lat": 25.76
+  },
+  {
+   "name": "Toronto, Ontario",
+   "lon": -79.38,
+   "lat": 43.65
+  },
+  {
+   "name": "Puerto Rico",
+   "lon": -66.1,
+   "lat": 18.47
+  },
+  {
+   "name": "St. Thomas",
+   "lon": -64.93,
+   "lat": 18.34
+  },
+  {
+   "name": "St. John",
+   "lon": -64.74,
+   "lat": 18.33
+  },
+  {
+   "name": "St. Croix",
+   "lon": -64.75,
+   "lat": 17.73
+  },
+  {
+   "name": "Tortola",
+   "lon": -64.62,
+   "lat": 18.43
+  },
+  {
+   "name": "The Bahamas",
+   "lon": -77.35,
+   "lat": 25.05
+  },
+  {
+   "name": "Cancún",
+   "lon": -86.85,
+   "lat": 21.16
+  },
+  {
+   "name": "Honduras",
+   "lon": -86.53,
+   "lat": 16.32
+  },
+  {
+   "name": "Costa Rica",
+   "lon": -84.09,
+   "lat": 9.93
+  },
+  {
+   "name": "Lisbon",
+   "lon": -9.14,
+   "lat": 38.72
+  },
+  {
+   "name": "Madrid",
+   "lon": -3.7,
+   "lat": 40.42
+  },
+  {
+   "name": "Barcelona",
+   "lon": 2.17,
+   "lat": 41.39
+  },
+  {
+   "name": "Paris",
+   "lon": 2.35,
+   "lat": 48.86
+  },
+  {
+   "name": "Amsterdam",
+   "lon": 4.9,
+   "lat": 52.37
+  },
+  {
+   "name": "Rome",
+   "lon": 12.5,
+   "lat": 41.9
+  },
+  {
+   "name": "Athens",
+   "lon": 23.73,
+   "lat": 37.98
+  },
+  {
+   "name": "Dubai",
+   "lon": 55.27,
+   "lat": 25.2
+  },
+  {
+   "name": "India",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ]
+}

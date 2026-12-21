@@ -1,0 +1,41 @@
+# Recounts my public commits once a day and redraws the README graphics.
+name: Refresh profile graphics
+
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-graphics
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install build tools
+        working-directory: tools
+        run: npm ci
+
+      - name: Download the commit list and redraw
+        working-directory: tools
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: npm run refresh
+
+      - name: Commit the graphics if they changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets tools/data/commits.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Refresh commit graphics"
+            git push
+          fi
